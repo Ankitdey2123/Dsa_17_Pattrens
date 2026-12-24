@@ -440,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Ankitdey2123/Dsa_17_Pattrens/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Ankitdey2123/Dsa_17_Pattrens/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/Ankitdey2123/Dsa_17_Pattrens/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Ankitdey2123/Dsa_17_Pattrens/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Ankitdey2123/Dsa_17_Pattrens/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Ankitdey2123/Dsa_17_Pattrens/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ankitdey2123/Dsa_17_Pattrens/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1077,4 +1078,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ankitdey2123/Dsa_17_Pattrens/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ankitdey2123/Dsa_17_Pattrens/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
